@@ -10,5 +10,7 @@ Solution:
 • Drift Root-Cause (KS & Chi-Square): Isolated time_since_login_min drift and a behavioral shift toward fewer, larger fraudulent transfers (monthly average > $3,000) driving the drop.
 
 Key Learnings & Business Value:
+
 • What I Learned: Standard ROC curves alone miss silent production failures; pairing label-free confidence monitoring with feature-level drift tests pinpoints why a model is breaking.
+
 • How It Helps Businesses: Gives fraud and security teams an early-warning trigger to retrain models on the exact drifting features before attackers exploit blind spots at scale.
